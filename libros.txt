@@ -1,0 +1,5 @@
+1,Python para todos,Charles Severance,Disponible
+2,Aprende Java,Ana Torres,Disponible
+3,Bases de datos,Carlos Mora,Disponible
+4,El Principito,Julio Verme,Disponible
+5,El libro de la vida,Jose Jose,Prestado
